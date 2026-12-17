@@ -1,4 +1,4 @@
-import{_ as o}from"./index-S_anoyEC.js";const a=`                    GNU AFFERO GENERAL PUBLIC LICENSE
+import{_ as o}from"./index-CEPx-diR.js";const a=`                    GNU AFFERO GENERAL PUBLIC LICENSE
                        Version 3, 19 November 2007
 
  Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
